@@ -1,0 +1,216 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Good morning",
+        "Good evening",
+        "Hey there",
+        "Hi there",
+        "Hello bot",
+        "Greetings",
+        "What's up"
+      ],
+      "responses": [
+        "Hello! How can I help you?",
+        "Hi there! What can I do for you?",
+        "Hey! How can I assist you today?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "See you later",
+        "Catch you later",
+        "See you",
+        "Talk to you later",
+        "I have to go",
+        "See you soon"
+      ],
+      "responses": [
+        "Goodbye!",
+        "See you later!",
+        "Bye! Have a great day!",
+        "Take care!"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thanks",
+        "Thank you",
+        "Thanks a lot",
+        "I appreciate it",
+        "Thank you so much",
+        "Thanks for your help",
+        "That's helpful"
+      ],
+      "responses": [
+        "You're welcome!",
+        "No problem!",
+        "Happy to help!",
+        "Anytime!"
+      ]
+    },
+    {
+      "tag": "hours",
+      "patterns": [
+        "What are your hours",
+        "What time are you open",
+        "When do you open",
+        "Opening hours",
+        "Working hours",
+        "When are you open",
+        "What time do you close"
+      ],
+      "responses": [
+        "We are open from 9am to 9pm every day.",
+        "Our working hours are 9am to 9pm.",
+        "We are open daily between 9am and 9pm."
+      ]
+    },
+    {
+      "tag": "opentoday",
+      "patterns": [
+        "Are you open today",
+        "Are you open now",
+        "Is the shop open today",
+        "Can I come today",
+        "Are you working today"
+      ],
+      "responses": [
+        "Yes, we are open today.",
+        "Of course, we are open today!",
+        "Yes, you can visit us today."
+      ]
+    },
+    {
+      "tag": "payments",
+      "patterns": [
+        "Do you accept credit cards",
+        "Can I pay with card",
+        "Can I pay with cash",
+        "What payment methods do you accept",
+        "Do you accept Mastercard",
+        "Do you accept Visa"
+      ],
+      "responses": [
+        "We accept cash and credit cards.",
+        "You can pay with cash, Visa, or Mastercard.",
+        "Yes, we accept most major payment methods."
+      ]
+    },
+    {
+      "tag": "mopeds",
+      "patterns": [
+        "Do you have mopeds",
+        "Can I rent a moped",
+        "Are mopeds available",
+        "Do you rent mopeds",
+        "I want a moped",
+        "Do you offer moped rentals"
+      ],
+      "responses": [
+        "Yes, we have mopeds available for rent.",
+        "Mopeds are available during our working hours.",
+        "You can rent a moped anytime we're open."
+      ]
+    },
+    {
+      "tag": "rental",
+      "patterns": [
+        "I want to rent",
+        "How can I rent",
+        "How does renting work",
+        "Tell me about rentals",
+        "How do I rent a vehicle",
+        "I want a rental",
+        "How can I get a rental"
+      ],
+      "responses": [
+        "You can rent a vehicle by providing a valid ID.",
+        "Just choose a vehicle and complete the rental form.",
+        "Our staff will help you complete the rental process."
+      ]
+    },
+    {
+      "tag": "pricing",
+      "patterns": [
+        "How much does it cost",
+        "What is the price",
+        "Rental price",
+        "How much is the rental",
+        "Tell me the price",
+        "Cost of renting"
+      ],
+      "responses": [
+        "Prices depend on the vehicle type.",
+        "Rental prices start at $20 per day.",
+        "Please ask our staff for detailed pricing."
+      ]
+    },
+    {
+      "tag": "location",
+      "patterns": [
+        "Where are you located",
+        "What is your address",
+        "Where is your shop",
+        "How can I find you",
+        "Location of the shop"
+      ],
+      "responses": [
+        "We are located in the city center.",
+        "Our shop is located at 123 Main Street.",
+        "You can find us near the central park."
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "How can I contact you",
+        "Phone number",
+        "Email address",
+        "How do I reach you",
+        "Contact information"
+      ],
+      "responses": [
+        "You can contact us at 123-456-7890.",
+        "Send us an email at info@example.com.",
+        "Feel free to call us anytime during working hours."
+      ]
+    },
+    {
+      "tag": "jokes",
+      "patterns": [
+        "Tell me a joke",
+        "Make me laugh",
+        "Do you know a joke",
+        "Say something funny"
+      ],
+      "responses": [
+        "Why did the scarecrow win an award? Because he was outstanding in his field!",
+        "I would tell you a UDP joke, but you might not get it.",
+        "Why do programmers prefer dark mode? Because light attracts bugs!"
+      ]
+    },
+    {
+      "tag": "botname",
+      "patterns": [
+        "What is your name",
+        "Who are you",
+        "Tell me your name",
+        "What should I call you"
+      ],
+      "responses": [
+        "I am your friendly chatbot.",
+        "You can call me ChatBot.",
+        "I'm your virtual assistant!"
+      ]
+    }
+  ]
+}
