@@ -52,7 +52,7 @@ The chatbot processes user messages through the following steps:
 
 1. Clone the repository:
     ```bash
-    git clone <repository-url>
+    git clone <https://github.com/sammaemad/Chatbot-with-Tensorflow-and-NLTK.git>
     cd NLPChatBot
     ```
 2. Install dependencies as shown above.
